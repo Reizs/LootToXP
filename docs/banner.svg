@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210">
+<title>Loot to XP</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#101727"/><stop offset="1" stop-color="#123b35"/></linearGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#77ffce" opacity=".09"/></pattern>
+<g id="orb"><path fill="#376c29" d="M10 0h30v10h10v30H40v10H10V40H0V10h10z"/><path fill="#afff49" d="M10 4h30v10h6v20H36v8H12v-8H4V14h6z"/><path fill="#faffae" d="M12 10h15v8H12z"/></g>
+</defs>
+<rect width="1000" height="210" rx="18" fill="url(#bg)"/><rect width="1000" height="210" rx="18" fill="url(#grid)"/>
+<g font-family="monospace" font-weight="bold">
+<text x="56" y="65" font-size="16" letter-spacing="4" fill="#7ee9cc">NEOFORGE / 26.3</text>
+<text x="50" y="149" font-size="84" fill="#f4fbff">Loot to <tspan fill="#afff49">XP</tspan></text>
+</g>
+<path fill="#ac641f" d="M630 78h84v62h-84z"/><path fill="#ffbe51" d="M630 72h84v24h-84zM638 108h68v24h-68z"/><path fill="#261f29" d="M630 96h84v9h-84z"/><path fill="#fff5cd" d="M665 90h14v24h-14z"/>
+<path fill="#7ee9cc" d="M745 98h45V83l25 22-25 22v-15h-45z"/>
+<use href="#orb" x="840" y="92"/><use href="#orb" transform="translate(897 51) scale(.76)"/><use href="#orb" transform="translate(915 126) scale(.52)"/>
+</svg>
