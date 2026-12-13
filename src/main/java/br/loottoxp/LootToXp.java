@@ -17,6 +17,7 @@ import net.neoforged.neoforge.event.entity.living.LivingDropsEvent;
 
 @Mod("loottoxp")
 public final class LootToXp {
+    private static final int XP_PER_ITEM_PER_LEVEL = 25;
     private static final ResourceKey<Enchantment> LOOT_TO_XP = ResourceKey.create(
             Registries.ENCHANTMENT, Identifier.fromNamespaceAndPath("loottoxp", "loot_to_xp"));
 
@@ -38,7 +39,7 @@ public final class LootToXp {
 
         int count = event.getDrops().stream().mapToInt(drop -> drop.getItem().getCount()).sum();
         if (count <= 0) return;
-        ExperienceOrb.award(level, mob.position(), count * rank);
+        ExperienceOrb.award(level, mob.position(), count * rank * XP_PER_ITEM_PER_LEVEL);
         event.getDrops().clear();
     }
 }

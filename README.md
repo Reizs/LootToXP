@@ -4,7 +4,7 @@
 
 **Transforme os drops dos mobs em experiência com um golpe de espada.**
 
-[Baixar v1.0.0](https://github.com/Reizs/LootToXP/releases/download/v1.0.0/loottoxp-1.0.0.jar) · [Instalação](#instalação) · [Guia de desenvolvimento](docs/DESENVOLVIMENTO.md) · [Relatar problema](https://github.com/Reizs/LootToXP/issues/new)
+[Baixar v1.1.0](https://github.com/Reizs/LootToXP/releases/download/v1.1.0/loottoxp-1.1.0.jar) · [Instalação](#instalação) · [Guia de desenvolvimento](docs/DESENVOLVIMENTO.md) · [Relatar problema](https://github.com/Reizs/LootToXP/issues/new)
 
 </div>
 
@@ -14,9 +14,9 @@ Encante uma espada com **Loot to XP** na mesa de encantamentos. Quando você der
 
 | Nível | XP por unidade | Exemplo com 4 ossos e 2 flechas |
 | :--- | ---: | ---: |
-| I | 1 | 6 XP |
-| II | 2 | 12 XP |
-| III | 3 | 18 XP |
+| I | 25 | 150 XP |
+| II | 50 | 300 XP |
+| III | 75 | 450 XP |
 
 Cada unidade conta, mesmo dentro de uma pilha. **Pilhagem** pode aumentar a quantidade de itens convertidos. **Remendo** pode usar os orbes para reparar equipamentos.
 
@@ -28,10 +28,10 @@ Mortes de jogadores, disparos de arco e mortes por queda não ativam o encantame
 ## Instalação
 
 1. Use Minecraft Java **26.3** com NeoForge **26.3.0.97**, a versão usada na compilação.
-2. Baixe o arquivo [loottoxp-1.0.0.jar](https://github.com/Reizs/LootToXP/releases/download/v1.0.0/loottoxp-1.0.0.jar) e coloque-o na pasta <code>mods</code> da instância.
+2. Baixe o arquivo [loottoxp-1.1.0.jar](https://github.com/Reizs/LootToXP/releases/download/v1.1.0/loottoxp-1.1.0.jar) e coloque-o na pasta <code>mods</code> da instância.
 3. Reinicie o jogo. Em multiplayer, instale a mesma versão no servidor e nos clientes.
 
-Não requer outros mods. A primeira versão foi compilada e ainda aguarda testes dentro do jogo.
+Não requer outros mods. Ao atualizar, retire o JAR antigo da pasta de mods. As espadas já encantadas usam os novos valores automaticamente.
 
 ### Teste rápido
 

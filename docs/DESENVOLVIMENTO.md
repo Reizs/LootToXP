@@ -27,7 +27,7 @@ Use um mundo descartável com comandos. Repita em servidor dedicado. Registre a 
 | Cenário | Resultado esperado |
 | --- | --- |
 | Golpe final com espada comum | Drops normais |
-| Golpe final com níveis I, II e III | Cada unidade gera respectivamente 1, 2 e 3 XP adicionais |
+| Golpe final com níveis I, II e III | Cada unidade gera respectivamente 25, 50 e 75 XP adicionais |
 | Mob sem drops | Sem XP adicional |
 | Morte por flecha, fogo ou queda | Sem conversão |
 | Jogador morto em PvP | Inventário segue as regras do mundo |
